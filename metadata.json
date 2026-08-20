@@ -1,0 +1,6 @@
+{
+  "name": "Mobilo RDC",
+  "description": "Plateforme de location de machinerie lourde et d'équipements industriels en RDC (BTP, Mines, Transport).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
